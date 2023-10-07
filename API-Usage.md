@@ -21,4 +21,4 @@ All methods have a documentation in the code if needed
 | createDepot | Create a custom depot |
 | createMixer | Create a custom mixer (There are no specificity) |
 | createPress| Create a custom press |
-| forEachCustomShaft| Execute the consumer for each Create Encased **_vanilla_** shaft (Doesn't support KubeJS custom shaft) |
+| forEachCustomShaft| Execute the consumer for each Create Encased **_vanilla_** custom shaft (Doesn't support KubeJS custom shaft) |
