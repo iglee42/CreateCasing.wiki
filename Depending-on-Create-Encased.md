@@ -3,7 +3,7 @@
 **Depending on Create Encased require [Create Dependency](https://github.com/Creators-of-Create/Create/wiki/Depending-on-Create)**
 
 ### Create version: **0.5.1.e**
-### Create Encased version: **1.5**
+### Create Encased version: **1.5.0**
 ### Minecraft version: **1.18.2/1.19.2/1.20.1**
 
 This page describes how a mod developer can add a dependency on Create Encased.
