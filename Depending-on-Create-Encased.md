@@ -82,3 +82,5 @@ Add the following dependency definition to your `mods.toml` file, replacing `mod
     ordering="NONE"
     side="BOTH"
 ```
+
+<p align="center">This page is inspired from <a href="https://github.com/Creators-of-Create/Create/wiki/Depending-on-Create">Create Wiki Page</a></p>
