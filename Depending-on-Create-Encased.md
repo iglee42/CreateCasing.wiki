@@ -22,7 +22,7 @@ This type of dependency is added to the Gradle buildscript so that Gradle and yo
 
 #### Configuration
 
-Add the following code to your `build.gradle` file. It defines the tterrag Maven, where Create, Flywheel, and Registrate jars are hosted.
+Add the following code to your `build.gradle` file. It defines the Maven repo, where CreateCasing jars are hosted.
 
 ```groovy
 repositories {
