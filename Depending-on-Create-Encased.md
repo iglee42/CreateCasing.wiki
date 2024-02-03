@@ -3,7 +3,7 @@
 **Depending on Create Encased require [Create Dependency](https://github.com/Creators-of-Create/Create/wiki/Depending-on-Create)**
 
 ### Create version: **0.5.1.f**
-### Create Encased version: **1.5.0-ht3**
+### Create Encased version: **1.6.0**
 ### Minecraft version: **1.18.2/1.19.2/1.20.1**
 
 This page describes how a mod developer can add a dependency on Create Encased.
@@ -50,19 +50,19 @@ Add the following properties to your `gradle.properties` file.
 For 1.18.2
 ```properties
 minecraft_version = 1.18.2
-create_casing_version = 1.5.0-ht3
+create_casing_version = 1.6.0
 ```
 
 For 1.19.2
 ```properties
 minecraft_version = 1.19.2
-create_casing_version = 1.5.0-ht3
+create_casing_version = 1.6.0
 ```
 
 For 1.20.1
 ```properties
 minecraft_version = 1.20.1
-create_casing_version = 1.5.0-ht3
+create_casing_version = 1.6.0
 ```
 
 ---
@@ -78,7 +78,7 @@ Add the following dependency definition to your `mods.toml` file, replacing `mod
 [[dependencies.modid]]
     modId="createcasing"
     mandatory=true
-    versionRange="[1.5.0-ht3,)"
+    versionRange="[1.6.0,)"
     ordering="NONE"
     side="BOTH"
 ```
