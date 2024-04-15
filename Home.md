@@ -2,7 +2,7 @@ Welcome to the Create Encased wiki!
 
 ### For Users
 * [[Development Status|Dev Status]]
-* [[KubeJS Integration|KubeJS]]
+* [[KubeJS Integration]]
 
 ### For Developers
 * [[Depending on Create Encased]]
