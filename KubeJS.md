@@ -1,3 +1,5 @@
+**The KubeJs api is disabled**
+
 # Introduction
 
 Create Encased has a KubeJs integration.
