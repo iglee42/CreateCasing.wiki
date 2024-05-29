@@ -28,7 +28,7 @@ Add the following code to your `build.gradle` file. It defines the Maven repo, w
 repositories {
     maven {
         //Iglee's Repo
-        url "http://maven.iglee.fr/releases"
+        url "https://iglee.fr:8081/releases"
         content {
             includeGroup "fr.iglee42"
         }
