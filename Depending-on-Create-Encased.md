@@ -50,19 +50,19 @@ Add the following properties to your `gradle.properties` file.
 For 1.18.2
 ```properties
 minecraft_version = 1.18.2
-create_casing_version = 1.6.0-ht1
+create_casing_version = 1.6.0-fix2
 ```
 
 For 1.19.2
 ```properties
 minecraft_version = 1.19.2
-create_casing_version = 1.6.0-ht1
+create_casing_version = 1.6.0-fix2
 ```
 
 For 1.20.1
 ```properties
 minecraft_version = 1.20.1
-create_casing_version = 1.6.0
+create_casing_version = 1.6.0-fix1
 ```
 
 ---
